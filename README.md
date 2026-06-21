@@ -1,6 +1,8 @@
 
 # 🚀 Uno R4 Matrix Clock (feat. Google Server)
 
+<img width="800" height="599" alt="Uno_R4_Matrix_Clock_COVER" src="https://github.com/user-attachments/assets/a9f74adc-6466-4ef2-82ab-6008fef3ade5" />
+
 A stylish scrolling digital clock built with the onboard LED matrix of the Arduino Uno R4 WiFi.
 
 Without using a separate RTC (Real-Time Clock) module, this project retrieves accurate time from the response header of a 🌐 Google server and displays it on the LED matrix.
